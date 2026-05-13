@@ -1,0 +1,29 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "Nama": "Bu Herliana",
+      "Jabatan": "Wali Kelas",
+      "Bio": "Membimbing dan mendampingi siswa-siswi kelas dengan penuh dedikasi.",
+      "URL Foto": "Bu HERLIANA.jpeg"
+    },
+    {
+      "Nama": "RAISA",
+      "Jabatan": "Ketua Kelas",
+      "Bio": "Pemimpin kelas yang bertanggung jawab dan siap membantu teman-teman.",
+      "URL Foto": "RAISA.jpeg"
+    },
+    {
+      "Nama": "NUR SYIPA APRILIA",
+      "Jabatan": "Wakil Ketua",
+      "Bio": "Mendukung ketua kelas dan memastikan semua program kelas berjalan lancar.",
+      "URL Foto": "SYIPA.jpeg"
+    },
+    {
+      "Nama": "MAHDIYAH",
+      "Jabatan": "Sekretaris",
+      "Bio": "Mengurus pencatatan absensi, agenda, dan administrasi kelas.",
+      "URL Foto": "MAHDIYAH.jpeg"
+    }
+  ]
+}
